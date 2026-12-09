@@ -5,21 +5,21 @@
 class Xr < Formula
   desc "xr - manage multiple git repositories"
   homepage "https://github.com/kohbis/xr"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kohbis/xr/releases/download/v0.6.0/xr_darwin_amd64.tar.gz"
-      sha256 "aea00bacd59a8998e1c5837a67a8237baa21b70e475359494a64b50a715671a1"
+      url "https://github.com/kohbis/xr/releases/download/v0.6.1/xr_darwin_amd64.tar.gz"
+      sha256 "332de0f58526294072e89c53d92b0c36ca5190c9ebdfc480e1b476cb93ea9001"
 
       define_method(:install) do
         bin.install "xr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kohbis/xr/releases/download/v0.6.0/xr_darwin_arm64.tar.gz"
-      sha256 "1c9acd8da2b40a8a57d7e1c213a5a127bdd6e6cb79951c81d9e79d5ab0ea4084"
+      url "https://github.com/kohbis/xr/releases/download/v0.6.1/xr_darwin_arm64.tar.gz"
+      sha256 "dc1af2b4d6be2b0d1efd8b61c4beecb38b23d6edd193abd2544e7df291c88ff5"
 
       define_method(:install) do
         bin.install "xr"
@@ -29,15 +29,15 @@ class Xr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kohbis/xr/releases/download/v0.6.0/xr_linux_amd64.tar.gz"
-      sha256 "4f159b65d768e908ff1bec5b8e1fd9b979f27d7bdc0d66e2a252564b13d52f28"
+      url "https://github.com/kohbis/xr/releases/download/v0.6.1/xr_linux_amd64.tar.gz"
+      sha256 "92a195051f1fa941d67c726e81cd924186be72dfe4be658485655e35bd4d610c"
       define_method(:install) do
         bin.install "xr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kohbis/xr/releases/download/v0.6.0/xr_linux_arm64.tar.gz"
-      sha256 "ad75544a672f47fa2ca243ffb512f7d1c12b4a9832c0cbebbd2f252579fa3c11"
+      url "https://github.com/kohbis/xr/releases/download/v0.6.1/xr_linux_arm64.tar.gz"
+      sha256 "22d3a4798f5a6ebcd0c65a35e51ba6a4d7be50c5d3f23d78a8ac8b93af61a85c"
       define_method(:install) do
         bin.install "xr"
       end
